@@ -22,11 +22,11 @@ The brief defines four distinct workstreams. The content questions are the gatin
 
 ### Result
 
-AI spun up workers to work on different parts of the website and kept them going till the initial design finished. I had to provide approval for some commands and provide content for the site as it worked.
+AI spun up workers to work on different parts of the website and kept them going till the initial design finished. I had to provide approval for some commands and provide content for the site as it worked. It presented a prototype of the site after all agents finished and combined code together.
 
 ## Redirect
 
-The CI/CD agent configured pages.yml but it needed imrovements. It had two concurrent jobs, when one is simple enough for my needs and will be more stable. I gave the agent this prompt. 
+The CI/CD agent configured pages.yml but it needed imrovements. It had two concurrent jobs that didn't communicate with each other correctly. I gave the agent the below prompt.
 
 ### Prompt
 
@@ -40,6 +40,34 @@ Revise the CI workflow.
 Updated [pages.yml](C:/Users/kentt/.codex/worktrees/7c11/personal-website/.github/workflows/pages.yml). All uses references now point to released action versions: checkout v6, setup-node v7, configure-pages v6, upload-pages-artifact v4, and deploy-pages v4. Fixed issue with separate build, artifact upload, and deployment jobs; deployment runs only on the default branch.
 
 ## Delegate
+
+### Prompt
+
+Complete the list of tasks in [website-tasks-2.md](./website-tasks-2.md) one at a time. After completing each task, report back progress and ask if the task is fully complete. If a task requires information to more information for content to proceed, ask questions in advance as needed. I will give you the ok to move on to the next task after verifying it is complete.
+
+### Response
+
+> The AI continued with a series of responses, but here are a few.
+
+```text
+Updated the goal card with all three goals shown in your GitHub profile: seek a 2027 internship, finish your degree, and improve your skills in SQL, C#, and web servers. I kept the existing long-term goal of becoming a C# software engineer.
+
+Does this task look complete? I’ll wait for your feedback before moving on.
+```
+
+```text
+The contrast check found the scroll cue’s muted text was at 4.44:1 against the hero background. I lightened it from #777d71 to #92978b, which raises contrast to 6.29:1. The other muted text colors I checked were above 5:1.
+
+Does this task look complete? (answered yes)
+
+Yes—thanks for confirming. I’ll move on to the first code-quality task: put the static page markup in index.html, leaving TypeScript for the changing marriage duration, copyright year, and navigation behavior.
+```
+
+```text
+`src/counter.ts` was unused starter code with no references elsewhere in the site, so I removed it. Does this task look complete? (answered yes)
+
+Great. All tasks from website-tasks-2.md are complete.
+```
 
 ## Evaluate
 
