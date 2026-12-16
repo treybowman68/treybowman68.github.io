@@ -47,7 +47,7 @@ Complete the list of tasks in [website-tasks-2.md](./website-tasks-2.md) one at 
 
 ### Response
 
-> The AI continued with a series of responses, but here are a few.
+_The AI gave a series of responses. Here are a few._
 
 ```text
 Updated the goal card with all three goals shown in your GitHub profile: seek a 2027 internship, finish your degree, and improve your skills in SQL, C#, and web servers. I kept the existing long-term goal of becoming a C# software engineer.
@@ -62,6 +62,8 @@ Does this task look complete? (answered yes)
 
 Yes—thanks for confirming. I’ll move on to the first code-quality task: put the static page markup in index.html, leaving TypeScript for the changing marriage duration, copyright year, and navigation behavior.
 ```
+
+Final response:
 
 ```text
 `src/counter.ts` was unused starter code with no references elsewhere in the site, so I removed it. Does this task look complete? (answered yes)
@@ -103,3 +105,24 @@ Do not make any changes to the website yet; focus on evaluating it and providing
 This technique wasn't in the PDF. I came up with this definition from my own research.
 
 > Assimilate means taking the completed work, information, or skills from an AI agent and incorporating them into your own workflow or final project. Unlike orchestrating, delegating, evaluating, or redirecting, assimilation focuses on using what an agent has produced or learned to improve the overall result.
+
+### Prompt
+
+`Accessibility Checker WCAG` Check my website https://treybowman68.github.io/ for WCAG 2.2 accessibility issues
+
+_I used this ChatGPT Codex [skill plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac3c07576c48191a8e6013257a624cf?open_in_app) for the prompt_
+
+### Response
+
+The WCAG 2.2 A/AA scan found **2 serious issues** on the homepage:
+
+- **WCAG 2.5.3, Label in Name:** The wordmark link’s accessible name is “Trey Bowman home,” which doesn’t include the visible text “Trey Bowman.” Update its accessible name to include the visible label.
+- **WCAG 1.4.3, Contrast:** “SCROLL TO EXPLORE” has a 4.44:1 contrast ratio against its background; the minimum is 4.5:1. The checker suggests changing the text color from `#777D71` to `#787E71`.
+
+The scan also flagged **six other color-contrast cases for manual review**. Keyboard access, meaningful alt text, form feedback, zoom/reflow, and screen-reader reading order also need human checks; automation can’t establish full WCAG conformance.
+
+The scan checked one page and found no linked accessibility statement. [View the checker’s WCAG 2.2 criteria](https://www.w3.org/TR/WCAG22/).
+
+### Result
+
+I had AI fix the issues it found with the tool. Small improvements to the site like these make it more readable and professional.
