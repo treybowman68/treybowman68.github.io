@@ -1,6 +1,8 @@
 # AI Transcript
 
-Throughout this assignment I used many prompts in many AI tools. Here are prompts related to each of the Agent Mangement techniques.
+**Task:** Create and deploy my personal website: [https://treybowman68.github.io](https://treybowman68.github.io/)
+
+_Throughout this assignment I used many prompts in many AI tools. Here are prompts related to each of the Agent Mangement techniques._
 
 ## Orchestration
 
