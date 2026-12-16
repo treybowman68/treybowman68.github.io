@@ -23,3 +23,18 @@ The brief defines four distinct workstreams. The content questions are the gatin
 ### Result
 
 AI spun up workers to work on different parts of the website and kept them going till the initial design finished. I had to provide approval for some commands and provide content for the site as it worked.
+
+## Redirect
+
+The CI/CD agent configured pages.yml but it needed imrovements. It had two concurrent jobs, when one is simple enough for my needs and will be more stable. I gave the agent this prompt. 
+
+### Prompt
+
+Revise the CI workflow. 
+- Update all "uses" fields to use the latest version of the released workflow. Look up versions to confirm you added the latest version.
+- The deploy steps should all be in one job
+- Be sure "uses" action workflows exist. VS Code is giving diagnostics that they don't. These versions were likely deprecated.
+
+### Response
+
+Updated [pages.yml](C:/Users/kentt/.codex/worktrees/7c11/personal-website/.github/workflows/pages.yml). All uses references now point to released action versions: checkout v6, setup-node v7, configure-pages v6, upload-pages-artifact v4, and deploy-pages v4. Build, artifact upload, and deployment are in one job; deployment runs only on the default branch.
