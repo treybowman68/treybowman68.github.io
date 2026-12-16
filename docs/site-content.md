@@ -10,8 +10,8 @@ Trey enjoys watching football, wrestling, and Transformers. He works at Lowe's i
 
 ## Marriage
 - Wedding date: April 11, 2026
-- Duration as of December 16, 2026: 8 months and 5 days (249 days).
-- Suggested paragraph: Trey is happily married and grateful to share life with his spouse. They were married on April 11, 2026, and have been married for 8 months and 5 days as of December 16, 2026.
+- Show the marriage duration as whole months before the first anniversary, then years and remaining months. Never display days.
+- Suggested paragraph: Trey is happily married and grateful to share life with his spouse. They have been married for [the automatically calculated duration].
 
 ## Goal
 Become a C# software engineer.
