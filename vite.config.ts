@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
-export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
-})
+const repository = process.env.GITHUB_REPOSITORY
+const [owner, repositoryName] = repository?.split('/') ?? []
+const isUserSite = owner && repositoryName?.toLowerCase() === `${owner}.github.io`.toLowerCase()
+const base = process.env.NODE_ENV === 'production' && repositoryName
+  ? (isUserSite ? '/' : `/${repositoryName}/`)
+  : '/'
+
+export default defineConfig({ base, devtools: { apply: 'serve' } })
